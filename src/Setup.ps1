@@ -342,6 +342,7 @@ function Uninstall-Redrive {
     Stop-RedriveTray | Out-Null
     Unregister-RedriveAutostart
     Dismount-RedriveDrive | Out-Null
+    Remove-RedriveDriveLabel | Out-Null
     if ($RemoveKeyFromTablet) {
         # undo what Setup did on the tablet: the web interface first (only if Setup turned it on), then the login key
         $probe = Test-RedriveDevice
