@@ -90,8 +90,10 @@ removed by an administrator window belongs to a different session, and Explorer 
   `reMarkable` folder with every PDF copy, any backups under `%LOCALAPPDATA%\redrive\backup`,
   and the folder you unzipped; delete those yourself if you want them gone. Nothing on the
   tablet changes. Two switches: `-KeepData` keeps settings, key, state and logs so a later
-  Install needs no password; `-RemoveKeyFromTablet` also removes redrive's login key from the
-  tablet (plug it in and wake it first, otherwise that step is skipped quietly).
+  Install needs no password; `-RemoveKeyFromTablet` also undoes redrive's changes on the
+  tablet: it turns the web interface back off if Install was the one that turned it on, and
+  removes redrive's login key. Plug the tablet in and wake it first; if it is not reachable,
+  uninstall says so and leaves both as they are.
 
 ## Command line
 
